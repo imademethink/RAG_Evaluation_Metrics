@@ -2,7 +2,7 @@
 
 <img width="1536" height="1024" alt="Thumbnail" src="https://github.com/user-attachments/assets/828175a6-c41d-41be-bacc-0cf16484997e" />
 
-# YouTube video with detailed explaination and demo https://youtu.be/5quhwvkYs30
+# YouTube video with detailed explaination and demo https://youtu.be/GnwdMoN7pV0
 
 # MRR - Mean Reciprocal Rank
 
